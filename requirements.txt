@@ -1,0 +1,7 @@
+flask
+opencv-python
+numpy
+requests
+sqlalchemy
+psycopg2-binary   # hanya dipakai kalau pakai PostgreSQL
+# dlib            # opsional: deteksi wajah supaya area baju lebih akurat (pip install dlib)
